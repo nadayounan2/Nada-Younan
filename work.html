@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nada Younan</title>
+
+    <!-- fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+
+
+
+    <link rel="stylesheet" href="styles.css">
+        <link rel="icon" type="image/png" href="images/icon-logo.png">
+
+</head>
+
+<body>
+
+
+   
+  
+    <!--SIDE BAR DESKTOP-->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-content">
+            <img src="images/logo-nada.png" alt="Logo" class="logo">
+            <ul>
+                <li><a href="index.html">About</a></li>
+                <li><a style="text-decoration: underline;" href="work.html">Work</a></li>
+                <li><a href="feature.html">Feature</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="shop.html">Shop</a></li>
+            </ul>
+            <a href="contact.html" >
+                <button class="cta">Contact me</button>
+            </a>
+
+            
+        </div>
+    </div>
+
+    <!--NAV BAR MOBILE-->
+     <div class="topbar">
+        <img src="images/logo-nada.png" alt="Logo" class="logo-mobile">
+        <div class="container" onclick="toggleMenu()">
+            <div class="bar1"></div>
+            <div class="bar2"></div>
+            <div class="bar3"></div>
+        </div>  
+        <div class="dropdown" id="dropdown">
+            <ul>
+                <li><a href="index.html">About</a></li>
+                <li><a style="text-decoration: underline;" href="work.html">Work</a></li>
+                <li><a href="feature.html">Feature</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                 <a href="contact.html" >
+                 <button class="cta">Contact me</button>
+                 </a>
+            </ul>
+           
+        </div>
+    </div>
+
+
+    <!--MAIN CONTENT-->
+
+    <div class="main-content">
+
+        <!--Title -->
+
+        <section>
+            <h10>My Projects</h10>
+            <p>
+               Check out previous projects including everything from branding projects,
+               <br>
+            digital & print design, type design, illustrations, packaging, web design, game design, video editing and more!
+            </p>
+
+        </section>
+
+        <!--projects filter-->
+        <section>
+           <div class="filter-buttons">
+                  <button class="filter-button active all" data-filter="all">
+                   All
+                  </button>
+                  <button class="filter-button branding" data-filter="branding">
+                    <img src="images/services-icons/branding.svg" alt="Branding"> Branding
+                  </button>
+                  <button class="filter-button editorial" data-filter="editorial">
+                    <img src="images/services-icons/editorial.svg" alt="Editorial"> Editorial
+                  </button>
+                  <button class="filter-button illustration" data-filter="illustration">
+                    <img src="images/services-icons/illustration.svg" alt="Illustration"> Illustration
+                  </button>
+                  <button class="filter-button packaging" data-filter="packaging">
+                    <img src="images/services-icons/packaging.svg" alt="Packaging"> Packaging
+                  </button>
+                  <br>
+                  <button class="filter-button web" data-filter="web-dev">
+                    <img src="images/services-icons/web-dev.svg" alt="Web Dev"> Web Dev
+                  </button>
+                  <button class="filter-button type" data-filter="type">
+                    <img src="images/services-icons/type.svg" alt="Type"> Type
+                  </button>
+                  <button class="filter-button video" data-filter="video-editing">
+                    <img src="images/services-icons/video-editing.svg" alt="Video Editing"> Video Editing
+                  </button>
+            </div>
+
+
+
+
+
+            <div class="projects">
+                
+                  <!-- Happiness debate-->
+                  <div class=" project branding editorial project-card">
+                    <img src="images/projects/happ-debate/happ-debate-.jpg" alt="happ-debate">
+                   
+                   <div class="project-info">
+                       <div class="text">
+                           <h3>The Happiness Debate</h3>
+                           <p>Visual Identity</p>
+                       </div>
+
+                      <div class="go-arrow arrow-link">
+                           <a href="happ-debate.html" >
+                               <button class="cta">
+                                    ↗
+                               </button>
+                           </a>
+                       </div>
+
+                   </div>
+               </div>
+
+                 <!-- Jirian -->
+                 <div class=" project branding editorial project-card">
+                    <img src="images/projects/Jirian/Jirian-1.jpg" alt="lvls">
+                    
+                    <div class="project-info">
+                        <div class="text">
+                            <h3>Jirian</h3>
+                            <p>Mountain Vie and NOS</p>
+                        </div>
+
+                       <div class="go-arrow arrow-link">
+                            <a href="Jirian.html" >
+                                <button class="cta">
+                                     ↗
+                                </button>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- KINGSWAY -->
+                <div class=" project branding editorial project-card">
+                    <img src="images/projects/Kingsway/Kingsway-cover.jpg" alt="kingswaysvisual">
+                    
+                    <div class="project-info">
+                        <div class="text">
+                            <h3>Kingsway</h3>
+                            <p>Mountain View</p>
+                        </div>
+
+                       <div class="go-arrow arrow-link">
+                            <a href="Kingsway.html" >
+                                <button class="cta">
+                                     ↗
+                                </button>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+                
+                 <!-- LVLS -->
+                 <div class=" project branding editorial project-card">
+                    <img src="images/projects/lvls-brochure/lvls-brochure-01.jpg" alt="lvls">
+                    
+                    <div class="project-info">
+                        <div class="text">
+                            <h3>Lvls</h3>
+                            <p>Mountain View</p>
+                        </div>
+
+                       <div class="go-arrow arrow-link">
+                            <a href="lvls.html" >
+                                <button class="cta">
+                                     ↗
+                                </button>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+               
+
+                
+
+                <!-- Aliva packaging -->
+                <div class=" project packaging project-card">
+                    <img src="images/projects/aliva-cover/aliva-cover-03.jpg" alt="Aliva_Packaging">
+                    
+                    <div class="project-info">
+                        <div class="text">
+                            <h3>Aliva</h3>
+                            <p>Mountain View</p>
+                        </div>
+
+                       <div class="go-arrow arrow-link">
+                            <a href="aliva-cover.html" >
+                                <button class="cta">
+                                     ↗
+                                </button>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+                
+               
+             
+                  <!-- plage-->
+                  <div class=" project branding editorial project-card">
+                    <img src="images/projects/plage/plage-cover.jpg" alt="plage">
+                   
+                   <div class="project-info">
+                       <div class="text">
+                           <h3>Plage</h3>
+                           <p>Mountain View</p>
+                       </div>
+
+                      <div class="go-arrow arrow-link">
+                           <a href="Plage.html" >
+                               <button class="cta">
+                                    ↗
+                               </button>
+                           </a>
+                       </div>
+
+                   </div>
+               </div>
+               
+
+                   
+
+
+
+                <!-- Bachelor -->
+                <div class=" project branding editorial project-card">
+                    <img src="images/projects/bachelor/bachelor-01.jpg" alt="Project Image">
+                    
+                    <div class="project-info">
+                        <div class="text">
+                            <h3>Bachelor Project</h3>
+                            <p>Al-Manasterly Palace</p>
+                        </div>
+
+                       <div class="go-arrow arrow-link">
+                            <a href="bachelor.html" >
+                                <button class="cta">
+                                     ↗
+                                </button>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+                 <!-- premasters -->
+                <div class=" project branding editorial project-card">
+                    <img src="images/projects/premasters/premasters-13.jpg" alt="Project Image">
+                    
+                    <div class="project-info">
+                        <div class="text">
+                            <h3>Premasters Project</h3>
+                            <p>Female Designers</p>
+                        </div>
+
+                       <div class="go-arrow arrow-link">
+                            <a href="premasters.html" >
+                                <button class="cta">
+                                     ↗
+                                </button>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                   <!-- Collet - game -->
+                   <div class=" project packaging branding editorial illustration project-card">
+                    <img src="images/projects/game/game-03.jpg" alt="Project Image">
+                    
+                    <div class="project-info">
+                        <div class="text">
+                            <h3>Collect</h3>
+                            <p>Game Design</p>
+                        </div>
+
+                       <div class="go-arrow arrow-link">
+                            <a href="game.html" >
+                                <button class="cta">
+                                     ↗
+                                </button>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                 <!-- pro chem 
+                <div class=" project branding project-card">
+                     <img src="images/projects/prochem/prochem-01.jpg" alt="Example Image">
+                    
+                    <div class="project-info">
+                        <div class="text">
+                            <h3>Pro Chem</h3>
+                            <p>For fine Chemicals</p>
+                        </div>
+
+                       <div class="go-arrow arrow-link">
+                            <a href="prochem.html" >
+                                <button class="cta">
+                                     ↗
+                                </button>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+                -->
+                
+
+                
+                
+
+            </div>
+        </section>
+
+        
+ 
+
+        <!--FOOTER-->
+         <footer class="footer">
+            <div class="column">
+                <img class="image-item" src="images/footer-element.svg" alt="img-footer">
+            </div>
+            <div class="column">
+                <ul>
+                    <li>
+                        <a href="https://www.linkedin.com/in/nada-younan/" target="_blank" rel="noopener noreferrer">LinkedIn
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.instagram.com/nadayounann/" target="_blank" rel="noopener noreferrer">Instagram
+                        </a>
+                    </li>
+                     <li>
+                        <a href="https://www.pinterest.com/Nadayounann/" target="_blank" rel="noopener noreferrer">Pinterest
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="column">
+                <ul>
+                    <li><a style="text-decoration: underline;" href="index.html">About</a></li>
+                    <li><a href="work.html">Work</a></li>
+                    <li><a href="feature.html">Features</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+
+                </ul>
+            </div>
+            <div class="column">
+                <ul>
+                    <li>Email: <a href="mailto:nadayounann@gmail.com">nadayounann@gmail.com</a></li>
+                </ul>
+                <p>&copy; 2026 Nada Younan.
+                    <br>All rights reserved.</p>
+            </div>
+        </footer>
+
+
+    </div>
+
+
+
+    <!--imgs
+     <div class="images">
+            <div class="image-item">
+                <img src="https://via.placeholder.com/300x200" alt="Example Image">
+            </div>
+            <div class="image-item">
+                <img src="https://via.placeholder.com/300x200" alt="Example Image">
+            </div>
+        </div>
+    -->
+
+
+
+<!--script for my project filter-->
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+        <script>
+        $(document).ready(function() {
+          $(".filter-button").on("click", function() {
+            var filterValue = $(this).attr('data-filter');
+
+            $(".filter-button").removeClass('active');
+            $(this).addClass('active');
+
+            if (filterValue == "all") {
+              $('.project').show(); // Show all projects
+            } else {
+              $('.project').hide(); // Hide all projects
+              $('.project.' + filterValue).show(); // Show projects matching the filter
+            }
+          });
+        });
+        </script>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
